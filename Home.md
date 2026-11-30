@@ -6,4 +6,4 @@ Install: [Releases](https://github.com/Kartoteka-Digital/kartoteka.addon/release
 
 Установка: [Releases](https://github.com/Kartoteka-Digital/kartoteka.addon/releases) → `kartoteka_addon.zip` → Blender **Edit › Preferences › Add-ons › Install…**. Язык аддона — как у Blender, либо выберите в его настройках (**Language**): 19 языков.
 
-<img src="https://raw.githubusercontent.com/Kartoteka-Digital/kartoteka.addon/main/images/thumbnail.png" width="320" alt="Kartoteka sidebar">
+<img src="https://raw.githubusercontent.com/Kartoteka-Digital/kartoteka.addon/main/images/sidebar.png" width="320" alt="Kartoteka sidebar">
