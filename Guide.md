@@ -36,7 +36,7 @@ Before **File → Export → glTF 2.0** turn the preview off. **Export GLB** and
 - **Create Preview 1:1** and **Create Form Icon 3:4** — renders into **Save Path**.
 - **Render / Skybox / Compositing settings** — engine, camera, distance, HDRI, rotation, blur.
 
-## Stretch by Size
+## Morph: Stretch by Size
 Stretch points by direction and start box sizes.
 
 ## Custom Properties
