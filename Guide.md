@@ -19,7 +19,7 @@ All panels are in the 3D Viewport sidebar (`N`) → **Kartoteka**.
 ## Quest Check
 Checks the selection (or the scene) for Quest: draw calls, small objects, texture memory. Click a row to select the objects; **Merge by Material** joins objects with the same material; **Resize to Power of Two** fixes textures that are not compressed on Quest.
 
-## Export
+## Kartoteka Export
 **Export GLB** — glb with the baked AO, modifiers always applied.
 
 ## Bake AO
@@ -32,11 +32,11 @@ Soft shading in corners, exported in the glb.
 
 Before **File → Export → glTF 2.0** turn the preview off. **Export GLB** and saving the `.blend` do it automatically.
 
-## Kartoteka Preview
+## Previews & Icons
 - **Create Preview 1:1** and **Create Form Icon 3:4** — renders into **Save Path**.
 - **Render / Skybox / Compositing settings** — engine, camera, distance, HDRI, rotation, blur.
 
-## Kartoteka Morph
+## Stretch by Size
 Stretch points by direction and start box sizes.
 
 ## Custom Properties
